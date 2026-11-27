@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "621629282200",
+    "project_id": "backit-1e343",
+    "storage_bucket": "backit-1e343.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:621629282200:android:9cf9666ac7fb7ff9f3fded",
+        "android_client_info": {
+          "package_name": "com.example.backit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8enT90j4hwq6cewphWrGuhd8OBQNLNmg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
