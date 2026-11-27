@@ -6,6 +6,14 @@
 
 ---
 
+## 🎥 Project Demo
+
+Watch the full demonstration of the BACKIT application:
+
+[▶ Watch BACKIT Demo on Google Drive](https://drive.google.com/file/d/1viWQjyLB_DubF1jiisBSHsRqB8S5sYqx/view?usp=sharing)
+
+---
+
 ## 📌 About the Project
 
 **BACKIT** is a Lost & Found mobile application developed to help students at Jordan University of Science and Technology (JUST) report lost and found belongings and make the recovery process easier and more organized.
@@ -45,10 +53,6 @@ Developed as part of the **Mobile Application Development training program with 
 5. The item owner reviews the claim and supporting evidence.
 6. The owner accepts or rejects the request.
 7. Notifications inform users about request updates.
-
-## 🎥 Project Demo
-
-[Watch the BACKIT Demo](https://drive.google.com/file/d/1viWQjyLB_DubF1jiisBSHsRqB8S5sYqx/view?usp=sharing)
 
 ## 📱 Platform
 
